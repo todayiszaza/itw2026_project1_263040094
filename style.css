@@ -121,3 +121,61 @@
     font-size: 13px;
     transform: rotate(-8deg);
 }
+
+/* about */
+
+.about {
+    padding: 100px 10%;
+    background: #eeeee5;
+}
+
+.section-heading {
+    margin-bottom: 55px;
+}
+
+.section-heading h2 {
+    margin-top: 15px;
+    font-family: Georgia, serif;
+    font-size: 48px;
+}
+
+.section-heading h2 span {
+    color: #81966d;
+    font-style: italic;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.about-title {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    line-height: 1.4;
+}
+
+.about-title em {
+    color: #81966d;
+}
+
+.about-description {
+    max-width: 480px;
+}
+
+.about-description p {
+    font-size: 13px;
+    line-height: 2;
+    color: #6e7067;
+    margin-bottom: 17px;
+}
+
+.about-signature {
+    margin-top: 30px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 17px;
+    color: #81966d;
+}

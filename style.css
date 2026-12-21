@@ -61,3 +61,63 @@
     border-bottom: 1px solid #8b927e;
     padding-bottom: 5px;
 }
+
+.hero {
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-visual {
+    position: relative;
+    width: 420px;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-circle {
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    background: #c5d7a5;
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.hero-photo {
+    position: relative;
+    z-index: 1;
+    width: 240px;
+    height: 320px;
+    padding: 9px;
+    background: white;
+    border: 2px solid white;
+    box-shadow: 8px 12px 25px rgba(0, 0, 0, 0.18);
+    transform: rotate(-3deg);
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.hero-star {
+    position: absolute;
+    top: 35px;
+    right: 15px;
+    font-size: 42px;
+    color: #81966d;
+}
+
+.hero-note {
+    position: absolute;
+    bottom: 35px;
+    right: 0;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 13px;
+    transform: rotate(-8deg);
+}

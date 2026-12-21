@@ -179,3 +179,134 @@
     font-size: 17px;
     color: #81966d;
 }
+
+
+/* my works */
+
+.works {
+    padding: 100px 10%;
+    background: #f8f6ef;
+}
+
+.works-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.works-heading h2 {
+    margin-top: 15px;
+    font-family: Georgia, serif;
+    font-size: 48px;
+}
+
+.works-heading h2 span {
+    color: #81966d;
+    font-style: italic;
+}
+
+.works-intro {
+    max-width: 260px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #77786f;
+}
+
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px 30px;
+}
+
+.work-card {
+    min-width: 0;
+}
+
+.work-preview {
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.work-card:hover .work-preview {
+    transform: translateY(-5px);
+}
+
+.preview-one {
+    background: #e5c5ce;
+    color: #523d46;
+}
+
+.preview-two {
+    background: #c8d6b1;
+    color: #34432e;
+}
+
+.preview-three {
+    background: #e8e2d3;
+    color: #5b594b;
+}
+
+.preview-four {
+    background: #d5d5e2;
+    color: #45455a;
+}
+
+.work-preview p {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: bold;
+    line-height: 1.15;
+}
+
+.preview-number {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.preview-caption {
+    position: absolute;
+    bottom: 20px;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.work-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 18px;
+}
+
+.work-info h3 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.work-info p {
+    font-size: 11px;
+    color: #898a80;
+}
+
+.work-info > span {
+    font-size: 20px;
+}
+
+.works-note {
+    text-align: center;
+    margin-top: 60px;
+    color: #929388;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+}

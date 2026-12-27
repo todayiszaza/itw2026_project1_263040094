@@ -875,3 +875,22 @@ img {
         text-align: center;
     }
 }
+
+.social-link {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 24px;
+    background: #ffe65c;
+    color: #171717;
+    border: 3px solid #171717;
+    border-radius: 12px;
+    box-shadow: 5px 5px 0 #171717;
+    font-weight: 800;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.social-link:hover {
+    transform: translate(3px, 3px);
+    box-shadow: 2px 2px 0 #171717;
+}

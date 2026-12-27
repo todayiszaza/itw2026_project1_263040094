@@ -216,7 +216,7 @@
 
 .works-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 45px 30px;
 }
 
@@ -490,4 +490,21 @@ body {
 
 .nav-button:hover {
     background: #81966d;
+}
+
+.work-preview {
+    background: #eeeee5;
+    height: 320px;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.work-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
 }

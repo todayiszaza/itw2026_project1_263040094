@@ -1,8 +1,92 @@
+
+/* =================================
+   RESET & GLOBAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f6ef;
+    color: #252820;
+}
+
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+    width: 100%;
+    padding: 25px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8f6ef;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+    color: #252820;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #81966d;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    font-size: 12px;
+    color: #55574e;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #81966d;
+}
+
+.nav-button {
+    padding: 12px 20px;
+    background: #252820;
+    color: white;
+    border-radius: 25px;
+    font-size: 11px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: #81966d;
+}
+
+
+/* =================================
+   HERO
+================================= */
+
 .hero {
     min-height: 600px;
     padding: 80px 10%;
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 40px;
     background: #f8f6ef;
 }
 
@@ -62,11 +146,6 @@
     padding-bottom: 5px;
 }
 
-.hero {
-    justify-content: space-between;
-    gap: 40px;
-}
-
 .hero-visual {
     position: relative;
     width: 420px;
@@ -74,6 +153,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
 }
 
 .hero-circle {
@@ -122,7 +202,10 @@
     transform: rotate(-8deg);
 }
 
-/* about */
+
+/* =================================
+   ABOUT
+================================= */
 
 .about {
     padding: 100px 10%;
@@ -181,10 +264,12 @@
 }
 
 
-/* my works */
+/* =================================
+   WORKS
+================================= */
 
 .works {
-    padding: 100px 10%;
+    padding: 100px 8%;
     background: #f8f6ef;
 }
 
@@ -214,72 +299,68 @@
     color: #77786f;
 }
 
+/* Kategori karya */
+
+.work-category {
+    margin-bottom: 85px;
+}
+
+.category-heading {
+    margin-bottom: 30px;
+}
+
+.category-heading h3 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-top: 12px;
+    color: #252820;
+}
+
+.category-heading h3 span {
+    color: #81966d;
+    font-style: italic;
+}
+
+/* Grid galeri */
+
 .works-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 45px 30px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px 25px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 .work-card {
     min-width: 0;
 }
 
+/* Preview gambar */
+
 .work-preview {
     position: relative;
-    height: 320px;
-    overflow: hidden;
+    height: 250px;
+    padding: 15px;
+    background: #eeeee5;
     display: flex;
-    align-items: center;
     justify-content: center;
-    text-align: center;
+    align-items: center;
+    overflow: hidden;
     transition: 0.3s;
+}
+
+.work-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
 }
 
 .work-card:hover .work-preview {
     transform: translateY(-5px);
 }
 
-.preview-one {
-    background: #e5c5ce;
-    color: #523d46;
-}
-
-.preview-two {
-    background: #c8d6b1;
-    color: #34432e;
-}
-
-.preview-three {
-    background: #e8e2d3;
-    color: #5b594b;
-}
-
-.preview-four {
-    background: #d5d5e2;
-    color: #45455a;
-}
-
-.work-preview p {
-    font-family: Georgia, serif;
-    font-size: 45px;
-    font-weight: bold;
-    line-height: 1.15;
-}
-
-.preview-number {
-    position: absolute;
-    top: 20px;
-    left: 20px;
-    font-size: 11px;
-    letter-spacing: 2px;
-}
-
-.preview-caption {
-    position: absolute;
-    bottom: 20px;
-    font-size: 9px;
-    letter-spacing: 2px;
-}
+/* Informasi karya */
 
 .work-info {
     display: flex;
@@ -310,6 +391,11 @@
     font-style: italic;
     font-size: 14px;
 }
+
+
+/* =================================
+   SKILLS
+================================= */
 
 .skills {
     padding: 100px 10%;
@@ -368,6 +454,11 @@
     color: #77786f;
 }
 
+
+/* =================================
+   CONTACT
+================================= */
+
 .contact {
     padding: 110px 10%;
     background: #81966d;
@@ -424,87 +515,151 @@
     color: #e5eadb;
 }
 
-/* reset */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+
+/* =================================
+   RESPONSIVE - TABLET
+================================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding: 70px 6%;
+        gap: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 52px;
+    }
+
+    .hero-visual {
+        width: 320px;
+    }
+
+    .works {
+        padding: 80px 6%;
+    }
+
+    .works-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-content {
+        gap: 35px;
+    }
+
 }
 
-html {
-    scroll-behavior: smooth;
-}
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f8f6ef;
-}
+/* =================================
+   RESPONSIVE - MOBILE
+================================= */
 
-/* NAVBAR */
-.navbar {
-    width: 100%;
-    padding: 25px 10%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: #f8f6ef;
-}
+@media (max-width: 600px) {
 
-.logo {
-    font-family: Georgia, serif;
-    font-size: 25px;
-    font-weight: bold;
-    color: #252820;
-    text-decoration: none;
-}
+    .navbar {
+        padding: 20px 6%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
 
-.logo span {
-    color: #81966d;
-}
+    .navbar nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        order: 3;
+    }
 
-.navbar nav {
-    display: flex;
-    gap: 35px;
-}
+    .hero {
+        min-height: auto;
+        padding: 60px 7%;
+        flex-direction: column;
+        text-align: center;
+    }
 
-.navbar nav a {
-    font-size: 12px;
-    color: #55574e;
-    text-decoration: none;
-    transition: 0.3s;
-}
+    .hero-content h1 {
+        font-size: 42px;
+    }
 
-.navbar nav a:hover {
-    color: #81966d;
-}
+    .hero-description {
+        margin: 0 auto;
+    }
 
-.nav-button {
-    padding: 12px 20px;
-    background: #252820;
-    color: white;
-    border-radius: 25px;
-    font-size: 11px;
-    text-decoration: none;
-    transition: 0.3s;
-}
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
 
-.nav-button:hover {
-    background: #81966d;
-}
+    .hero-visual {
+        width: 100%;
+        max-width: 350px;
+        height: 380px;
+    }
 
-.work-preview {
-    background: #eeeee5;
-    height: 300px;
-    padding: 15px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-}
+    .hero-circle {
+        width: 270px;
+        height: 270px;
+    }
 
-.work-preview img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
+    .hero-photo {
+        width: 210px;
+        height: 280px;
+    }
+
+    .about,
+    .skills {
+        padding: 70px 7%;
+    }
+
+    .section-heading h2,
+    .skills-heading h2 {
+        font-size: 38px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-title {
+        font-size: 30px;
+    }
+
+    .works {
+        padding: 70px 6%;
+    }
+
+    .works-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .works-heading h2 {
+        font-size: 38px;
+    }
+
+    .category-heading h3 {
+        font-size: 30px;
+    }
+
+    .works-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .work-preview {
+        height: 300px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact {
+        padding: 80px 7%;
+    }
+
+    .contact h2 {
+        font-size: 42px;
+    }
+
 }

@@ -368,3 +368,58 @@
     color: #77786f;
 }
 
+.contact {
+    padding: 110px 10%;
+    background: #81966d;
+    text-align: center;
+    color: #f8f6ef;
+}
+
+.contact .eyebrow {
+    color: #e5eadb;
+}
+
+.contact h2 {
+    margin: 30px 0 20px;
+    font-family: Georgia, serif;
+    font-size: 58px;
+    line-height: 1.2;
+}
+
+.contact h2 span {
+    color: #e8cbd2;
+    font-style: italic;
+}
+
+.contact-description {
+    max-width: 430px;
+    margin: 0 auto;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #edf0e7;
+}
+
+.contact-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 28px;
+    background: #f8f6ef;
+    color: #34392e;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background: #e8cbd2;
+    transform: translateY(-3px);
+}
+
+.contact-note {
+    margin-top: 45px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 13px;
+    color: #e5eadb;
+}

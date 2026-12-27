@@ -362,16 +362,12 @@ img {
     font-size: clamp(36px, 5vw, 57px);
     line-height: 1;
     letter-spacing: -2px;
+    transform: translateY(-40px);
 }
 
 .about-big-text span {
     color: var(--white);
     -webkit-text-stroke: 1px var(--black);
-}
-
-.about-doodle {
-    text-align: right;
-    font-size: 30px;
 }
 
 .about-copy {

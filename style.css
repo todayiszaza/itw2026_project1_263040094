@@ -912,6 +912,37 @@ img {
     font-weight: 800;
 }
 
+.project-link {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 12px;
+    padding: 9px 16px;
+
+    background: #ff5bbd;
+    color: #171717;
+    border: 2px solid #171717;
+    box-shadow: 3px 3px 0 #171717;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+
+    transition: all 0.2s ease;
+}
+
+.project-link:hover {
+    background: #d9c5ff;
+    box-shadow: 1px 1px 0 #171717;
+    transform: translate(2px, 2px);
+}
+
+.project-link:active {
+    box-shadow: none;
+    transform: translate(3px, 3px);
+}
+
 .web-projects .work-card img {
     width: 100%;
     height: auto;

@@ -52,10 +52,8 @@ Website menggunakan konsep **Y2K** dengan tampilan playful, colorful, dan sediki
 - Elemen dekorasi dan aset visual lainnya memakai symbol untuk mendukung konsep desain website.
 
 ## AI Log
-
 Dalam proses pengerjaan website ini, saya menggunakan AI sebagai alat bantu untuk mencari ide, memahami kode, dan membantu menyelesaikan kendala selama pengembangan.
 
-## AI Log
 | Tanggal | Tool | Untuk Apa | Yang Saya Ambil |
 |---|---|---|---|
 | 27-12-2026 | ChatGPT | Membantu menghubungkan form Contact dengan EmailJS | Referensi penggunaan JavaScript untuk mengirim pesan melalui EmailJS. |

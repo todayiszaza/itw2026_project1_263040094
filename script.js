@@ -35,3 +35,46 @@ if (contactForm) {
         });
     });
 }
+
+// ARTWORK LIGHTBOX
+
+const lightbox = document.getElementById("artworkLightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxClose = document.getElementById("lightboxClose");
+
+const artworkImages = document.querySelectorAll(
+    ".graphic-grid .work-card img, .typography-grid .work-card img"
+);
+
+// Open artwork
+artworkImages.forEach(function (image) {
+    image.addEventListener("click", function () {
+        lightboxImage.src = image.src;
+        lightboxImage.alt = image.alt;
+
+        lightbox.classList.add("active");
+        document.body.style.overflow = "hidden";
+    });
+});
+
+// Close artwork
+function closeLightbox() {
+    lightbox.classList.remove("active");
+    lightboxImage.src = "";
+    document.body.style.overflow = "";
+}
+
+lightboxClose.addEventListener("click", closeLightbox);
+
+lightbox.addEventListener("click", function (event) {
+    if (event.target === lightbox) {
+        closeLightbox();
+    }
+});
+
+// Close with Escape key
+document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+        closeLightbox();
+    }
+});

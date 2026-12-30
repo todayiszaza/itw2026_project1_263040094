@@ -9,20 +9,29 @@
 </head>
 <body>
 
-    <!-- NAVBAR -->
-    <header class="navbar">
-        <a href="#home" class="logo">VSTD<span> ✳</span></a>
+<header class="navbar">
 
-        <nav class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#works">Works</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <a href="#home" class="logo">VSTD ✳</a>
 
-        <span class="nav-tag">CREATIVE ARCHIVE '26</span>
-    </header>
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <nav class="nav-links">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#works">WORKS</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
+    <div class="nav-tag">CREATIVE ARCHIVE '26</div>
+
+</header>
 
     <main>
         <!-- HERO -->
@@ -386,6 +395,15 @@
         <p>NewJeans Never Die</p>
         <a href="#home" class="back-top">BACK TO TOP ↑</a>
     </footer>
+
+<!-- ARTWORK LIGHTBOX -->
+<div class="lightbox" id="artworkLightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+        &times;
+    </button>
+
+    <img src="" alt="Enlarged artwork" id="lightboxImage">
+</div>
 
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script src="./script.js"></script>

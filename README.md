@@ -45,7 +45,7 @@ Website menggunakan konsep **Y2K** dengan tampilan playful, colorful, dan sediki
 - EmailJS
 
 ## Kredit Aset
-- Si bagian home shout out to my queen Hanni NewJeans.
+- Foto di bagian home; shout out to my queen Hanni NewJeans.
 - Karya pada bagian Graphic Design merupakan hasil karya desain saya sendiri.
 - Karya pada bagian Typography merupakan hasil eksperimen tipografi saya.
 - Screenshot pada bagian Web Projects berasal dari project website yang pernah saya kerjakan, yaitu NewJeans Official Profile, Windah Basudara Streamer Profile, dan Sneaker Store Landing Page.
